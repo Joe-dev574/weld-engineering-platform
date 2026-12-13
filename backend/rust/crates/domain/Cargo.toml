@@ -1,0 +1,9 @@
+[package]
+name = "weld-engineering-domain"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+publish.workspace = true
+description = "Authoritative welding engineering domain types"
+
+[dependencies]

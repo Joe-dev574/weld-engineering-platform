@@ -1,0 +1,18 @@
+---
+description: Non-negotiable engineering, AI, and data-integrity rules
+alwaysApply: true
+---
+
+# Engineering constitution
+
+- Rust owns the backend domain and authoritative engineering records.
+- SwiftUI is the native Apple field application. Xcode is authoritative for Apple builds.
+- PostgreSQL is the cloud source of truth. SQLite/GRDB is local field persistence.
+- Preserve original evidence. Never silently replace original values with converted ones.
+- Keep specified, actual, calculated, estimated, and unknown values distinct.
+- Every datapoint requires provenance.
+- AI output is proposed, never verified fact. Humans approve.
+- The initial AI agent must not diagnose failures or assign root causes.
+- Offline operation is mandatory. Sync must not silently overwrite conflicts.
+- Collect first. Validate second. Interpret later.
+- Build the smallest reliable system that establishes the next phase.

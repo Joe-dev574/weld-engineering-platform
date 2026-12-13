@@ -1,0 +1,13 @@
+[project]
+name = "weld-engineering-processing"
+version = "0.1.0"
+description = "Specialized document and AI processing (Phase 7)"
+requires-python = ">=3.12"
+dependencies = []
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+include = ["document_processing*", "ai_extraction*", "vision*"]

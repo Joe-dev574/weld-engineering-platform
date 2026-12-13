@@ -1,0 +1,31 @@
+---
+description: Agent operating protocol for the weld engineering platform
+alwaysApply: true
+---
+
+# Agent operating protocol
+
+Before starting a task:
+
+1. Read `constitution/PROJECT_CONSTITUTION.md`.
+2. Read the relevant phase in `plans/BUILD_PHASES.md`.
+3. Read `plans/ACCEPTANCE_CRITERIA.md` for the current phase.
+4. Review `plans/ARCHITECTURE_DECISIONS.md` when architecture is involved.
+5. Review `documentation/DEVELOPMENT_NOTES.md`.
+6. Identify files you intend to modify.
+7. Explain the approach when the task requires architectural change.
+
+After completing a task:
+
+1. Report changed files.
+2. Explain implementation decisions.
+3. Run required tests.
+4. Report build results.
+5. Identify outstanding issues.
+6. Update `documentation/DEVELOPMENT_NOTES.md`.
+7. Record lessons learned.
+8. Confirm acceptance criteria.
+
+Do not independently redefine architecture or bypass constitution rules.
+Do not start the next build phase until the current phase is accepted.
+The developer retains authority over architecture changes and phase acceptance.
